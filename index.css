@@ -1,25 +1,66 @@
 body{
-    font-family: Arial;
+    font-family: Comic Sans, cursive, sans serif;
+    background-image: url(https://i.pinimg.com/736x/b4/98/ab/b498ab2bce098940cc1fe7664ce5c482.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
 }
-h1{
-    color: #ffffff;
+
+.cabecalho{
+font-size: 25px;
+}
+.cientista-maluco {
+    display:block;
+    margin: 0 auto;
+    width: 500px;
+    height: 300px;
+    border: 4px solid #000000;
+    transition: transform 1.5s ease;
+}
+#toggle{
+    display: none;
+}
+.cientista-maluco:active{
+    transform: rotate(360deg);
+}
+#toggle:checked + label .cientista-maluco {
+    transform: rotate(360deg);
+}
+label{
+    cursor: pointer;
+}
+
+.header{
+    background-color: rgb(44, 44, 44);
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.titulo{
+    color: green;
+    font-family: Courier New, monospace;
+    font-weight: bold;
+    margin-top: 120px;
     background-color: black;
     border-radius: 10px;
     padding: 20px 50px 10px 50px;
     text-align: center;
 }
-.cientista-maluco {
-    animation-name: cientistamaluco;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    width: 500px;
-    height: 300px;
+.divdocientista{
+    display: flex;
+    justify-content: center;
 }
-
-.cientista-maluco:hover{
-    transform: rotate(180deg) ;
+.cabecalho{
+    display:inline-block;
+    text-align: center;
 }
-@keyframe cientistamaluco{
-    transition: 0.5s ease-in-out;
+.home1{
+    text-align: center;
 }
